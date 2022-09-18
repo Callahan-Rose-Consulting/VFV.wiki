@@ -7,4 +7,4 @@ Team Alpha meeting time: Thursday 8pm EST
 Team Omega meeting time: Thursday 7pm EST
 ### Getting the game running:
 - Install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
-- Install [2019.2.8f1](unityhub://2019.2.18f1/bbf64de26e34)
+- Install  [Unity version 2019.2.18](https://unity3d.com/get-unity/download/archive)
