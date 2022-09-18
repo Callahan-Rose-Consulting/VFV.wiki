@@ -8,6 +8,7 @@
 - Install  [Unity version 2019.2.18](https://unity3d.com/get-unity/download/archive)
 - Install [Visual Studio 2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
 - Install [Git](https://git-scm.com/downloads)
+- Install [Git Large File Storage](https://git-lfs.github.com/)
 
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
