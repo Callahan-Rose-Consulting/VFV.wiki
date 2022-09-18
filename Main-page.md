@@ -1,7 +1,10 @@
-[Storyboard](https://lucid.app/lucidchart/c70d5521-aaef-4d1f-881d-accf072ca4b0/edit?page=0_0&invitationId=inv_fbbb34bc-5a88-489f-b460-ca7bc0b71f57#)
+An overview of the game story along with game flow can be found here->[Storyboard](https://lucid.app/lucidchart/c70d5521-aaef-4d1f-881d-accf072ca4b0/edit?page=0_0&invitationId=inv_fbbb34bc-5a88-489f-b460-ca7bc0b71f57#)
 
-[Mindmanager](https://share.mindmanager.com/#publish/xmL6ainIM3qS2d6fyLv5uNXavKLjLyVF-uE8o6kH)
+Alpha and Omega team tasks can be found here ->[Mindmanager](https://share.mindmanager.com/#publish/xmL6ainIM3qS2d6fyLv5uNXavKLjLyVF-uE8o6kH)
 
 Team Alpha meeting time: Thursday 8pm EST
 
 Team Omega meeting time: Thursday 7pm EST
+### Getting the game running:
+- Install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
+- Install [2019.2.8f1](unityhub://2019.2.18f1/bbf64de26e34)
