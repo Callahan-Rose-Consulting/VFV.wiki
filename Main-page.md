@@ -12,3 +12,4 @@
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
+- Currently working on hosting WebGL build of game on github [here](https://donaldmurf.github.io/VFV/)
