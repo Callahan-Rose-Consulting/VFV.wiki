@@ -8,3 +8,4 @@ Team Omega meeting time: Thursday 7pm EST
 ### Getting the game running:
 - Install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
 - Install  [Unity version 2019.2.18](https://unity3d.com/get-unity/download/archive)
+- Install [Visual Studio 2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
