@@ -13,4 +13,6 @@
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
-- Currently working on hosting WebGL build of game on github [here](https://donaldmurf.github.io/VFV/)
+
+### Important Notes:
+- Because this project has large files (mostly videos), Git LFS is required. This causes problems when trying to host the game to play on WebGL. Also, Player Results are stored in a directory created in the root of the project. Changing this project to WebGL would require an overhaul of the player results file implementation. 
