@@ -25,6 +25,4 @@
   - Explain Interview event (Thursday)
 
 ### Important Notes:
-- Because this project has large files (mostly videos), Git LFS is required. This causes problems when trying to host the game to play on WebGL. Also, Player Results are stored in a directory created in the root of the project. Changing this project to WebGL would require an overhaul of the player results file implementation. 
-
-- 
+- Because this project has large files (mostly videos), Git LFS is required. **This causes problems when trying to host the game to play on WebGL**. Also, Player Results are stored in a directory created in the root of the project. **Changing this project to WebGL would require an overhaul of the player results file implementation**. There is a WebGL branch  that can be cloned and played locally in a web browser with WebAssembly. 
