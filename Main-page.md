@@ -10,7 +10,7 @@
 - Team Alpha meeting time: Thursday 8pm EST
 - Team Omega meeting time: Thursday 7pm EST
 
-![](https://poetsandquants.com/wp-content/uploads/sites/5/2017/10/UM-Dearborn-College-of-Business-logo.jpg)
+![](https://secure.touchnet.com/C21591_ustores/web/uploaded_images/mall/UMD_FORMS_LOGO.PNG)
 
 ### Setting Up the Project:
 - Install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
@@ -19,6 +19,7 @@
 - Install [Git](https://git-scm.com/downloads)
 - Install [Git Large File Storage](https://git-lfs.github.com/)
 
+![](https://ih1.redbubble.net/image.3406570980.1167/st,small,507x507-pad,600x600,f8f8f8.jpg)
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
