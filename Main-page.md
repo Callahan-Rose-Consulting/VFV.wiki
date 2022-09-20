@@ -20,6 +20,8 @@
 - Install [Git Large File Storage](https://git-lfs.github.com/)
 
 ![](https://ih1.redbubble.net/image.3406570980.1167/st,small,507x507-pad,600x600,f8f8f8.jpg)
+
+
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
@@ -30,6 +32,8 @@
   - Explain how to end the game
   - Explain Wellness event (Tuesday)
   - Explain Interview event (Thursday)
+
+![](https://cdn.mos.cms.futurecdn.net/8gzcr6RpGStvZFA2qRt4v6-1200-80.jpg)
 
 ### Important Notes:
 - Because this project has large files (mostly videos), Git LFS is required. **This causes problems when trying to host the game to play on WebGL**. Also, Player Results are stored in a directory created in the root of the project. **Changing this project to WebGL would require an overhaul of the player results file implementation**. There is a WebGL branch  that can be cloned and played locally in a web browser with WebAssembly. 
