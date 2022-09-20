@@ -1,3 +1,6 @@
+## Introduction:
+ This is a game developed with Unity, which uses C#. The purpose of this game is to be used as a teaching tool. Players explore different career paths and learn how to better prepare for interviews. Although this game is designed with assumption the player is a US armed forces veteran, its not restricted for veteran use only. Anyone can use this tool to improve their interviewing skills. This tool is an ongoing senior design project developed by college students for a non-profit organization.
+
 ### Design Team Information:
 - An overview of the game story along with game flow can be found in the [Storyboard](https://lucid.app/lucidchart/c70d5521-aaef-4d1f-881d-accf072ca4b0/edit?page=0_0&invitationId=inv_fbbb34bc-5a88-489f-b460-ca7bc0b71f57#)
 - Alpha and Omega team tasks can be found in the [Mindmanager](https://share.mindmanager.com/#publish/xmL6ainIM3qS2d6fyLv5uNXavKLjLyVF-uE8o6kH)
@@ -13,6 +16,15 @@
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
+  - Explain how ReplaceKeyWords works with NPC text boxes and how this controls the flow of the game
+    - Go over all ReplaceKeyWords
+  - Explain how Player Results file is generated
+  - Explain how to spend action points
+  - Explain how to end the game
+  - Explain Wellness event (Tuesday)
+  - Explain Interview event (Thursday)
 
 ### Important Notes:
 - Because this project has large files (mostly videos), Git LFS is required. This causes problems when trying to host the game to play on WebGL. Also, Player Results are stored in a directory created in the root of the project. Changing this project to WebGL would require an overhaul of the player results file implementation. 
+
+- 
