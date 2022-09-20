@@ -1,5 +1,5 @@
 ## Introduction:
- This is a game developed with Unity, which uses C#. The purpose of this game is to be used as a teaching tool. Players explore different career paths and learn how to better prepare for interviews. Although this game is designed with assumption the player is a US armed forces veteran, its not restricted for veteran use only. Anyone can use this tool to improve their interviewing skills. This tool is an ongoing senior design project developed by college students for a non-profit organization.
+ This is a game developed with Unity, which uses C#. The purpose of this game is to be used as a teaching tool. Players explore different career paths and learn how to better prepare for interviews. Although this game is designed with the assumption that the player is a US armed forces veteran, its not restricted for veteran use only. Anyone can use this tool to improve their interviewing skills. This tool is an ongoing senior design project developed by college students for a non-profit organization.
 
 ### Design Team Information:
 - An overview of the game story along with game flow can be found in the [Storyboard](https://lucid.app/lucidchart/c70d5521-aaef-4d1f-881d-accf072ca4b0/edit?page=0_0&invitationId=inv_fbbb34bc-5a88-489f-b460-ca7bc0b71f57#)
