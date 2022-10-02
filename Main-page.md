@@ -25,6 +25,7 @@
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
+-[How to use GitHub with Git start to finish](https://youtu.be/SlxHFOqU6zc)
   - Explain how ReplaceKeyWords works with NPC text boxes and how this controls the flow of the game
     - Go over all ReplaceKeyWords
   - Explain how Player Results file is generated
