@@ -26,8 +26,8 @@
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
 - [VIDEO: How to use GitHub with Git start to finish](https://youtu.be/SlxHFOqU6zc)
-  
-![](https://cdn.mos.cms.futurecdn.net/8gzcr6RpGStvZFA2qRt4v6-1200-80.jpg)
 
+ [![IMAGE ALT TEXT HERE](https://cdn.mos.cms.futurecdn.net/8gzcr6RpGStvZFA2qRt4v6-1200-80.jpg)](https://youtu.be/SlxHFOqU6zc)
+  
 ### Important Notes:
 - Because this project has large files (mostly videos), Git LFS is required. **This causes problems when trying to host the game to play on WebGL**. Also, Player Results are stored in a directory created in the root of the project. **Changing this project to WebGL would require an overhaul of the player results file implementation**. There is a WebGL branch  that can be cloned and played locally in a web browser with WebAssembly. 
