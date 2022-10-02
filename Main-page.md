@@ -25,7 +25,7 @@
 ### How-To:
 - [Useful Git commands](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - (future YouTube videos planned to go here)
-- [How to use GitHub with Git start to finish](https://youtu.be/SlxHFOqU6zc)
+- [VIDEO: How to use GitHub with Git start to finish](https://youtu.be/SlxHFOqU6zc)
   
 ![](https://cdn.mos.cms.futurecdn.net/8gzcr6RpGStvZFA2qRt4v6-1200-80.jpg)
 
